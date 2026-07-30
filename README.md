@@ -50,7 +50,7 @@ Connect the ESP32 and ADS8232 as follows:
 
 Guide users through the software setup process:
 
-1. Clone this repository: `git clone https://github.com/dannyngweekiat/esp32-serial-BLE-ECG`
+1. Clone this repository: `git clone https://github.com/dannyngweekiat/esp32-serial-BLE-ECG-arduino`
 2. Open the project in Arduino 1.8.19.
 3. Upload the code to your ESP32.
 
