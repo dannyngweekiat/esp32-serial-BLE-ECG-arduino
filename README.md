@@ -26,7 +26,7 @@ Welcome to the ECG Data Acquisition and Transmission project! This open-source e
 
 ## Getting Started
 
-This project is created for Arduino 1.8.19
+This project is created for Arduino 2.0
 
 ### Hardware Setup
 
@@ -50,8 +50,8 @@ Connect the ESP32 and ADS8232 as follows:
 
 Guide users through the software setup process:
 
-1. Clone this repository: `git clone https://github.com/dannyngweekiat/esp32-serial-BLE-ECG-arduino`
-2. Open the project in Arduino 1.8.19.
+1. Clone this repository: `git clone https://github.com/dannyngweekiat/esp32-serial-BLE-ECG`
+2. Open the project in Arduino 2.0.
 3. Upload the code to your ESP32.
 
 ## Usage
