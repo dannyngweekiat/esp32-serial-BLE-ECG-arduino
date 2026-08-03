@@ -38,13 +38,13 @@ Hardware required for this project:
 
 Connect the ESP32 and ADS8232 as follows:
 
-| ESP32 | ADS8232 |
-| ----- | ------- |
-| 3V3   | 3.3V    |
-| GND   | GND     |
-| 4     | OUTPUT  |
-| 16/RX2| LOFF-   |
-| 17/TX2| LOFF+   |
+| ESP32       | ADS8232 |
+| ----------- | ------- |
+| 3V3         | 3.3V    |
+| GND         | GND     |
+| GPIO4/ADC10 | OUTPUT  |
+| GPIO16/RX2  | LOFF-   |
+| GPIO16/TX2  | LOFF+   |
 
 ### Software Setup
 
